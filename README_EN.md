@@ -8,18 +8,20 @@ Adds brand-new characters, weapons, items and pets to Brotato. Every character c
 
 ## Content Overview
 
+**👥 Local Co-op Mode Support**
+
 | Type | Count |
 |:---:|:---:|
-| 🥔 Characters | 54 |
-| ⚔️ Weapons  | 16 |
+| 🥔 Characters | 60+ |
+| ⚔️ Weapons  | 15 |
 | 🎒 Items | 12 |
 | 🐾 Pets | 3 |
-| 🏆 Challenges | 11 |
+| 🏆 Challenges | 10 |
 
 ---
 
 <details>
-<summary><strong style="font-size: 1.5em;">Characters (54)</strong></summary>
+<summary><strong style="font-size: 1.5em;">Characters (60+)</strong></summary>
 <br>
 
 | Character | A poem praises him thus |
@@ -75,7 +77,7 @@ Adds brand-new characters, weapons, items and pets to Brotato. Every character c
 </details>
 
 <details>
-<summary><strong style="font-size: 1.5em;">Weapons (16)</strong></summary>
+<summary><strong style="font-size: 1.5em;">Weapons (15)</strong></summary>
 <br>
 
 | Weapon | A poem praises him thus |

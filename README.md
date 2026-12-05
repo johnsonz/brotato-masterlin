@@ -8,18 +8,20 @@
 
 ## 内容总览
 
+**👥 支持本地多人合作模式，联机mod未测试**
+
 | 类型 | 数量 |
 |:---:|:---:|
-| 🥔 角色 | 54 |
-| ⚔️ 武器 | 16 |
+| 🥔 角色 | 60+ |
+| ⚔️ 武器 | 15 |
 | 🎒 道具 | 12 |
 | 🐾 宠物 | 3 |
-| 🏆 角色解锁成就 | 11 |
+| 🏆 角色解锁成就 | 10 |
 
 ---
 
 <details>
-<summary><strong style="font-size: 1.5em;">角色(54 名)</strong></summary>
+<summary><strong style="font-size: 1.5em;">角色(60+ 名)</strong></summary>
 <br>
 
 | 角色 | 有诗赞曰 |
@@ -75,7 +77,7 @@
 </details>
 
 <details>
-<summary><strong style="font-size: 1.5em;">武器(16 把)</strong></summary>
+<summary><strong style="font-size: 1.5em;">武器(15 把)</strong></summary>
 <br>
 
 | 武器 | 有诗赞曰 |
